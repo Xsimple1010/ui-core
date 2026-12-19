@@ -5,7 +5,7 @@ edition.workspace = true
 
 [dependencies]
 ui-core-macros = { path = "../ui-core-macros" }
-web-time = "=0.2.3" # std::time::Instant dá panic em wasm32-unknown-unknown
+web-time = "=1.1.0" # std::time::Instant dá panic em wasm32-unknown-unknown
 
 [dev-dependencies]
 flutter_rust_bridge = "=2.13.0"
