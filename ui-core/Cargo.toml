@@ -1,0 +1,11 @@
+[package]
+name = "ui-core"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+ui-core-macros = { path = "../ui-core-macros" }
+web-time = "=0.2.3" # std::time::Instant dá panic em wasm32-unknown-unknown
+
+[dev-dependencies]
+flutter_rust_bridge = "=2.13.0"
